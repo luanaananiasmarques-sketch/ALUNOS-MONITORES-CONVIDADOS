@@ -1,0 +1,15 @@
+alunos = int(input("Digite a quantidade de alunos: "))
+monitores = int(input("Digite a quantidade de monitores: "))
+convidados = int(input("Digite a quantidade de convidados: "))
+
+total = alunos + monitores + convidados
+
+# Verifica o limite de convidados
+if convidados > 20:
+    print("Erro: o número de convidados ultrapassa o limite de 20.")
+else:
+    # Verifica o total de pessoas
+    if total > 100:
+        print("Erro: o número total de pessoas ultrapassa os 100 ingressos.")
+    else:
+        print("Tudo certo! Evento dentro das regras.")
